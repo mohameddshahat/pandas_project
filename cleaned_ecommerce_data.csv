@@ -1,0 +1,45 @@
+ID, Customer_Name,Order_ID,Order_Date,Product, Category,Quantity,Price,Payment_Method,Status,Total
+100,Customer_100,ORD-41285,2024-11-22,Blender,Home,3,38.0,Cash on Delivery,Shipped,114.0
+102,Customer_102,ORD-84355,2024-12-23,Tennis racket,Sports,1,389.05,PayPal,Delivered,389.05
+103,Customer_103,ORD-57811,2025-03-19,Science,Books,5,233.92,PayPal,Processing,1169.6
+104,Customer_104,ORD-93614,2025-10-20,Biography,Books,1,552.51,Cash on Delivery,Processing,552.51
+105,Customer_105,ORD-22442,2024-11-20,Tennis racket,Sports,3,122.06,Cash on Delivery,Cancelled,366.18
+108,Customer_108,ORD-64400,2025-10-23,Science,Books,1,600.29,Cash on Delivery,Processing,600.29
+111,Customer_111,ORD-72349,2025-10-22,Comics,Books,2,865.77,Credit Card,Returned,1731.54
+113,Customer_113,ORD-23994,2025-07-24,Fiction,Books,1,411.81,Credit Card,Processing,411.81
+118,Customer_118,ORD-96061,2025-05-31,Science,Books,5,247.82,PayPal,Processing,1239.1
+119,Customer_119,ORD-76016,2024-12-19,Basketball,Sports,4,438.19,Cash on Delivery,Processing,1752.76
+122,Customer_122,ORD-21443,2025-05-16,Microwave,Home,2,556.93,PayPal,Shipped,1113.86
+126,Customer_126,ORD-11261,2025-05-18,Shoes,Clothing,4,836.8,Bank Transfer,Cancelled,3347.2
+129,Customer_129,ORD-48863,2025-06-22,Science,Books,4,736.71,Bank Transfer,Returned,2946.84
+137,Customer_137,ORD-91254,2025-02-23,Vacuum,Home,3,100.0,Cash on Delivery,Delivered,300.0
+140,Customer_140,ORD-67096,2025-02-26,Fiction,Books,4,588.98,Credit Card,Returned,2355.92
+141,Customer_141,ORD-45059,2025-02-13,Fiction,Books,3,546.04,Cash on Delivery,Returned,1638.12
+142,Customer_142,ORD-69018,2025-10-30,Shoes,Clothing,5,645.26,Credit Card,Shipped,3226.3
+144,Customer_144,ORD-89452,2025-01-27,Football,Sports,5,849.07,Bank Transfer,Processing,4245.35
+148,Customer_148,ORD-38423,2025-03-13,Tennis racket,Sports,1,660.98,Cash on Delivery,Returned,660.98
+149,Customer_149,ORD-95911,2025-06-29,Comics,Books,5,896.38,Bank Transfer,Cancelled,4481.9
+150,Customer_150,ORD-76902,2024-11-27,Yoga mat,Sports,1,206.19,Credit Card,Returned,206.19
+152,Customer_152,ORD-72869,2025-09-22,Lamp,Home,3,233.11,PayPal,Returned,699.33
+153,Customer_153,ORD-29721,2025-07-16,Yoga mat,Sports,4,278.9,Cash on Delivery,Processing,1115.6
+154,Customer_154,ORD-95990,2025-02-21,Blender,Home,5,789.64,Cash on Delivery,Cancelled,3948.2
+159,Customer_159,ORD-98162,2025-07-28,Microwave,Home,3,163.16,PayPal,Shipped,489.48
+161,Customer_161,ORD-27653,2024-12-15,Science,Books,4,209.32,Bank Transfer,Shipped,837.28
+162,Customer_162,ORD-27743,2025-05-19,Blender,Home,2,155.76,Credit Card,Returned,311.52
+172,Customer_172,ORD-48008,2024-11-18,Comics,Books,2,942.76,Bank Transfer,Returned,1885.52
+174,Customer_174,ORD-16766,2025-09-20,Microwave,Home,4,187.48,Credit Card,Returned,749.92
+175,Customer_175,ORD-56651,2025-02-24,Headphones,Electronics,1,111.36,Credit Card,Processing,111.36
+176,Customer_176,ORD-95794,2025-07-22,Comics,Books,5,530.52,Cash on Delivery,Shipped,2652.6
+177,Customer_177,ORD-64136,2025-07-28,Laptop,Electronics,1,69.48,Bank Transfer,Returned,69.48
+178,Customer_178,ORD-89906,2025-09-18,Tennis racket,Sports,3,472.14,PayPal,Returned,1416.42
+185,Customer_185,ORD-57123,2025-08-14,Football,Sports,2,730.92,Cash on Delivery,Cancelled,1461.84
+187,Customer_187,ORD-41292,2024-11-19,Smartphone,Electronics,3,882.96,Bank Transfer,Returned,2648.88
+188,Customer_188,ORD-58590,2024-11-19,Microwave,Home,5,504.05,Cash on Delivery,Shipped,2520.25
+189,Customer_189,ORD-30627,2025-08-14,Lamp,Home,1,814.68,Cash on Delivery,Returned,814.68
+190,Customer_190,ORD-38469,2025-06-29,Vacuum,Home,1,920.37,Bank Transfer,Processing,920.37
+191,Customer_191,ORD-41810,2025-07-18,Fiction,Books,2,881.02,Cash on Delivery,Returned,1762.04
+195,Customer_195,ORD-82876,2025-06-19,Biography,Books,5,817.46,Cash on Delivery,Returned,4087.3
+197,Customer_197,ORD-79139,2025-06-23,Blender,Home,1,160.16,PayPal,Cancelled,160.16
+199,Customer_199,ORD-82922,2025-01-22,Blender,Home,5,372.28,Credit Card,Shipped,1861.3999999999999
+175,Customer_175,ORD-56651,2025-02-24,Headphones,Electronics,1,111.36,Credit Card,Processing,111.36
+142,Customer_142,ORD-69018,2025-10-30,Shoes,Clothing,5,645.26,Credit Card,Shipped,3226.3
